@@ -47,9 +47,9 @@ with pic3:
         st.markdown("<h5 style='text-align: center;'>Story of a Spade</h5>",unsafe_allow_html=True)
         st.image("spade.jpg")
 
-opt = st.radio("Do you wish to get a ticket", options=("Yep", "Nahh", "Make a reservation"))
+opt = st.radio("Do you wish to get a ticket", options=("Yes", "No", "Make a reservation"))
 
-if opt == "Yep":
+if opt == "Yes":
         boy = st.text_input("Are you alone or with company?")
 
         if boy.lower() == "alone":
@@ -75,7 +75,7 @@ if opt == "Yep":
         else:
             st.warning("Please Enter a Valid Choice")
 
-elif opt == "Nahh":
+elif opt == "No":
         st.write("Thank you, have a nice freakin' day")
         st.markdown("> What were you even doing here?")
         # break
